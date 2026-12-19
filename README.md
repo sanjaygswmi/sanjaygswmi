@@ -2,7 +2,7 @@
 
 **Software Engineer · Technical Team Leader · Founder, [The Tech Makers](https://thetechmakers.com/)**
 
-I build and lead the development of practical software products, web platforms, APIs and business applications. With **12+ years of professional experience in software development (since 2014)** and an **MCA** background, I bring together hands-on engineering, technical problem-solving, project delivery and team leadership.
+I build and lead the development of practical software products, web platforms, APIs and business applications. With **12+ years of professional experience in software development** and an **MCA** background, I bring together hands-on engineering, technical problem-solving, project delivery and team leadership.
 
 I enjoy turning complex requirements into maintainable, reliable software — from planning and architecture through implementation, integrations, deployment and ongoing improvement.
 
