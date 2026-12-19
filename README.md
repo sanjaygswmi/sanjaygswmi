@@ -36,7 +36,7 @@ Embedded systems, IoT, automation, performance engineering and AI-assisted devel
 
 ## Building with The Tech Makers
 
-I founded **[The Tech Makers](https://thetechmakers.com/)**, where I lead software development and help businesses build practical digital solutions. Our work includes custom software, web applications, e-commerce platforms, APIs and integrations.
+I founded **[The Tech Makers](https://thetechmakers.com/)** in **2017**, where I lead software development and help businesses build practical digital solutions. Our work includes custom software, web applications, e-commerce platforms, APIs and integrations.
 
 I stay involved in both the technical details and the bigger picture: understanding requirements, choosing practical solutions, guiding implementation and ensuring work reaches production reliably.
 
